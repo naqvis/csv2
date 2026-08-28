@@ -1,0 +1,12 @@
+name: csv2
+version: 0.1.0
+
+authors:
+  - Ali Naqvi <syed.alinaqvi@gmail.com>
+
+description: |
+  A fast, memory-mapped CSV reader and writer for Crystal, with an API compatible with the stdlib CSV module.
+
+crystal: ">= 1.21.0"
+
+license: MIT
